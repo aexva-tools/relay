@@ -1,0 +1,9 @@
+.env
+.env.*
+.env-v2
+state/
+state-v2/
+*.pem
+*.key
+*.log
+node_modules/
